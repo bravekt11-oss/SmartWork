@@ -1,0 +1,5 @@
+{
+  "name": "SmartCSKH - AI Reporting System",
+  "description": "An enterprise-grade Customer Service reporting system designed with Google Sheets, Apps Script, and Gemini AI integration for sentiment analysis and automated insights.",
+  "requestFramePermissions": []
+}
